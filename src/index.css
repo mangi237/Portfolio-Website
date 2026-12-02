@@ -1,0 +1,170 @@
+@import "tailwindcss";
+
+@theme {
+  /* Color Palette */
+  --color-on-secondary-fixed: #002108;
+  --color-secondary-fixed: #69ff87;
+  --color-on-secondary-fixed-variant: #00531e;
+  --color-surface-container-low: #f1f3ff;
+  --color-on-secondary: #ffffff;
+  --color-on-background: #171c26;
+  --color-background: #f9f9ff;
+  --color-surface-variant: #dee2f1;
+  --color-secondary-fixed-dim: #3ce36a;
+  --color-primary: #b02f00;
+  --color-on-tertiary: #ffffff;
+  --color-surface-bright: #f9f9ff;
+  --color-surface-container: #e9edfc;
+  --color-error: #ba1a1a;
+  --color-on-surface-variant: #5b4039;
+  --color-surface-container-highest: #dee2f1;
+  --color-inverse-on-surface: #ecf0ff;
+  --color-primary-fixed-dim: #ffb5a0;
+  --color-on-secondary-container: #00732c;
+  --color-tertiary-fixed: #ffdea9;
+  --color-secondary-container: #5cfd80;
+  --color-primary-container: #ff5722;
+  --color-on-primary: #ffffff;
+  --color-outline: #907067;
+  --color-on-primary-container: #541200;
+  --color-tertiary-fixed-dim: #ffba27;
+  --color-inverse-primary: #ffb5a0;
+  --color-secondary: #006e2a;
+  --color-on-error-container: #93000a;
+  --color-surface-container-high: #e4e8f6;
+  --color-surface: #f9f9ff;
+  --color-primary-fixed: #ffdbd1;
+  --color-on-tertiary-container: #392600;
+  --color-on-tertiary-fixed-variant: #5e4100;
+  --color-surface-dim: #d6dae8;
+  --color-surface-container-lowest: #ffffff;
+  --color-tertiary-container: #bd8700;
+  --color-tertiary: #7d5800;
+  --color-on-surface: #171c26;
+  --color-on-tertiary-fixed: #271900;
+  --color-inverse-surface: #2b303b;
+  --color-outline-variant: #e4beb4;
+  --color-surface-tint: #b02f00;
+  --color-on-error: #ffffff;
+  --color-on-primary-fixed-variant: #862200;
+  --color-on-primary-fixed: #3b0900;
+  --color-error-container: #ffdad6;
+
+  /* Spacing Tokens */
+  --spacing-margin-mobile: 1.25rem;
+  --spacing-gutter: 1.5rem;
+  --spacing-margin: 3rem;
+  --spacing-space-md: 1.25rem;
+  --spacing-space-xs: 0.375rem;
+  --spacing-space-sm: 0.75rem;
+  --spacing-space-lg: 2rem;
+  --spacing-gutter-mobile: 1rem;
+  --spacing-space-xl: 3.5rem;
+
+  /* Font Families */
+  --font-display-hero: "Space Grotesk", sans-serif;
+  --font-display-hero-mobile: "Space Grotesk", sans-serif;
+  --font-headline-lg: "Space Grotesk", sans-serif;
+  --font-headline-lg-mobile: "Space Grotesk", sans-serif;
+  --font-headline-md: "Space Grotesk", sans-serif;
+  --font-headline-sm: "Space Grotesk", sans-serif;
+  --font-label-lg: "Space Grotesk", sans-serif;
+  --font-label-md: "Space Grotesk", sans-serif;
+  --font-label-caps: "Space Grotesk", sans-serif;
+  --font-body-lg: "Plus Jakarta Sans", sans-serif;
+  --font-body-md: "Plus Jakarta Sans", sans-serif;
+  --font-body-sm: "Plus Jakarta Sans", sans-serif;
+
+  /* Font Sizes */
+  --text-display-hero: 4.5rem;
+  --text-display-hero--line-height: 4.75rem;
+  --text-display-hero--letter-spacing: -0.04em;
+  --text-display-hero--font-weight: 700;
+
+  --text-display-hero-mobile: 2.75rem;
+  --text-display-hero-mobile--line-height: 3rem;
+  --text-display-hero-mobile--letter-spacing: -0.03em;
+  --text-display-hero-mobile--font-weight: 700;
+
+  --text-headline-lg: 3rem;
+  --text-headline-lg--line-height: 3.5rem;
+  --text-headline-lg--letter-spacing: -0.03em;
+  --text-headline-lg--font-weight: 700;
+
+  --text-headline-lg-mobile: 2rem;
+  --text-headline-lg-mobile--line-height: 2.5rem;
+  --text-headline-lg-mobile--letter-spacing: -0.02em;
+  --text-headline-lg-mobile--font-weight: 700;
+
+  --text-headline-md: 2rem;
+  --text-headline-md--line-height: 2.5rem;
+  --text-headline-md--letter-spacing: -0.02em;
+  --text-headline-md--font-weight: 600;
+
+  --text-headline-sm: 1.5rem;
+  --text-headline-sm--line-height: 2rem;
+  --text-headline-sm--letter-spacing: -0.01em;
+  --text-headline-sm--font-weight: 600;
+
+  --text-label-lg: 1rem;
+  --text-label-lg--line-height: 1.25rem;
+  --text-label-lg--letter-spacing: 0.02em;
+  --text-label-lg--font-weight: 600;
+
+  --text-label-md: 0.8125rem;
+  --text-label-md--line-height: 1rem;
+  --text-label-md--letter-spacing: 0.04em;
+  --text-label-md--font-weight: 600;
+
+  --text-label-caps: 0.6875rem;
+  --text-label-caps--line-height: 0.875rem;
+  --text-label-caps--letter-spacing: 0.1em;
+  --text-label-caps--font-weight: 700;
+
+  --text-body-lg: 1.125rem;
+  --text-body-lg--line-height: 1.875rem;
+  --text-body-lg--letter-spacing: -0.01em;
+  --text-body-lg--font-weight: 400;
+
+  --text-body-md: 1rem;
+  --text-body-md--line-height: 1.625rem;
+  --text-body-md--letter-spacing: 0em;
+  --text-body-md--font-weight: 400;
+
+  --text-body-sm: 0.875rem;
+  --text-body-sm--line-height: 1.375rem;
+  --text-body-sm--letter-spacing: 0em;
+  --text-body-sm--font-weight: 500;
+}
+
+@layer base {
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    overscroll-behavior: none;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  .material-symbols-outlined {
+    font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
